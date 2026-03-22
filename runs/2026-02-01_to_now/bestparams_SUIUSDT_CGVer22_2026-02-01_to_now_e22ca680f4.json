@@ -1,0 +1,223 @@
+{
+  "RUN_KEY": "2026-02-01_to_now_e22ca680f4",
+  "rangeKey": "2026-02-01_to_now",
+  "pick": "MAX_RANK_PIPELINE",
+  "optProfile": "ENTRY_CORE",
+  "comboGenVersion": 22,
+  "generatedUtc": "2026-03-14T18:16:29.039824+00:00",
+  "stagePreset": [
+    {
+      "name": "coarse_7d",
+      "bars": 672,
+      "keep_ratio": 0.08,
+      "max_keep": 2500,
+      "max_dd_stop_pct": 22.0
+    },
+    {
+      "name": "mid_30d",
+      "bars": 2880,
+      "keep_ratio": 0.25,
+      "max_keep": 500,
+      "max_dd_stop_pct": 27.0
+    },
+    {
+      "name": "full",
+      "bars": null,
+      "keep_ratio": 1.0,
+      "max_keep": null,
+      "max_dd_stop_pct": null
+    }
+  ],
+  "profileConfig": {
+    "SEARCH_MODE": "WIDE",
+    "DELTA_THRESHOLDS": [
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18
+    ],
+    "MIN_SCORES": [
+      72.0,
+      74.0,
+      76.0,
+      78.0
+    ],
+    "ENTRY_SCORE_GAP_FAST_LIST": [
+      2.0,
+      3.0,
+      4.0
+    ],
+    "ENTRY_SCORE_GAP_CONFIRMED_LIST": [
+      8.0,
+      9.0,
+      10.0
+    ],
+    "REENTRY_SCORE_PENALTY_LIST": [
+      4.0,
+      6.0,
+      8.0
+    ],
+    "SL_MULTS": [
+      1.0,
+      1.1,
+      1.2
+    ],
+    "TP_MULTS": [
+      2.8,
+      3.0,
+      3.2
+    ],
+    "CONF_LONG_MINS": [
+      55.0
+    ],
+    "CONF_SHORT_MAXS": [
+      45.0
+    ],
+    "EXIT_MODES": [
+      "SLTP_ONLY"
+    ],
+    "USE_B15_FILTERS": [
+      true
+    ],
+    "B15_LONG_MINS": [
+      52.0,
+      53.0,
+      54.0
+    ],
+    "B15_SHORT_MAXS": [
+      46.0,
+      47.0,
+      48.0
+    ],
+    "USE_DELTA_PERSIST_FILTERS": [
+      true
+    ],
+    "DELTA_PERSIST_THRESHOLDS": [
+      0.09,
+      0.12,
+      0.15
+    ],
+    "USE_DOUBLE_CONFIRM_FILTERS": [
+      true
+    ],
+    "DOUBLE_CONFIRM_BARS_LIST": [
+      1,
+      2
+    ]
+  },
+  "symbols": {
+    "ADAUSDT": {
+      "DELTA_THRESHOLD": 0.1,
+      "DELTATHRESHOLD": 0.1,
+      "MIN_SCORE": 72.0,
+      "MINSCORE": 72.0,
+      "CONFIRM_LONG_MIN": 55.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRM_SHORT_MAX": 45.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "SL_MULT": 1.0,
+      "sl_mult": 1.0,
+      "SLMULT": 1.0,
+      "slmult": 1.0,
+      "TP_MULT": 2.8,
+      "tp_mult": 2.8,
+      "TPMULT": 2.8,
+      "tpmult": 2.8,
+      "USE_BAYES_MOMENTUM_FILTER": true,
+      "USEBAYESMOMENTUMFILTER": true,
+      "BAYES_MOMENTUM_LONG_MIN": 54.0,
+      "BAYESMOMENTUMLONGMIN": 54.0,
+      "BAYES_MOMENTUM_SHORT_MAX": 48.0,
+      "BAYESMOMENTUMSHORTMAX": 48.0,
+      "USE_DELTA_PERSIST_FILTER": true,
+      "USEDELTAPERSISTFILTER": true,
+      "DELTAPERSISTWINDOWSEC": 600,
+      "DELTA_PERSIST_THRESHOLD": 0.15,
+      "DELTAPERSISTTHRESHOLD": 0.15,
+      "DOUBLE_CONFIRM_GO": true,
+      "DOUBLECONFIRMGO": true,
+      "DC_BARS": 2,
+      "DCBARS": 2,
+      "ENTRY_SCORE_GAP_FAST": 2.0,
+      "ENTRYSCOREGAPFAST": 2.0,
+      "ENTRY_SCORE_GAP_CONFIRMED": 9.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRY_SCORE_PENALTY": 4.0,
+      "REENTRYSCOREPENALTY": 4.0,
+      "exitmode": "SLTP_ONLY",
+      "exit_mode": "SLTP_ONLY",
+      "EXIT_MODE": "SLTP_ONLY",
+      "ATRPERIOD": 10,
+      "SIGNALDEBOUNCE": 1500,
+      "useAdx": true,
+      "adxLen": 14,
+      "adxSmoothing": 14,
+      "adxThreshold": 20.0,
+      "meta": {
+        "rank": 4.974855589643029,
+        "trades": 72,
+        "profitUsdt": 139.28206403824743,
+        "pnlPct": 6.964103201912371,
+        "maxDdPct": 2.841782303241917,
+        "comboIndex": 127
+      }
+    },
+    "SUIUSDT": {
+      "DELTA_THRESHOLD": 0.18,
+      "DELTATHRESHOLD": 0.18,
+      "MIN_SCORE": 74.0,
+      "MINSCORE": 74.0,
+      "CONFIRM_LONG_MIN": 55.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRM_SHORT_MAX": 45.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "SL_MULT": 1.0,
+      "sl_mult": 1.0,
+      "SLMULT": 1.0,
+      "slmult": 1.0,
+      "TP_MULT": 3.2,
+      "tp_mult": 3.2,
+      "TPMULT": 3.2,
+      "tpmult": 3.2,
+      "USE_BAYES_MOMENTUM_FILTER": true,
+      "USEBAYESMOMENTUMFILTER": true,
+      "BAYES_MOMENTUM_LONG_MIN": 54.0,
+      "BAYESMOMENTUMLONGMIN": 54.0,
+      "BAYES_MOMENTUM_SHORT_MAX": 46.0,
+      "BAYESMOMENTUMSHORTMAX": 46.0,
+      "USE_DELTA_PERSIST_FILTER": true,
+      "USEDELTAPERSISTFILTER": true,
+      "DELTAPERSISTWINDOWSEC": 600,
+      "DELTA_PERSIST_THRESHOLD": 0.15,
+      "DELTAPERSISTTHRESHOLD": 0.15,
+      "DOUBLE_CONFIRM_GO": true,
+      "DOUBLECONFIRMGO": true,
+      "DC_BARS": 2,
+      "DCBARS": 2,
+      "ENTRY_SCORE_GAP_FAST": 3.0,
+      "ENTRYSCOREGAPFAST": 3.0,
+      "ENTRY_SCORE_GAP_CONFIRMED": 10.0,
+      "ENTRYSCOREGAPCONFIRMED": 10.0,
+      "REENTRY_SCORE_PENALTY": 8.0,
+      "REENTRYSCOREPENALTY": 8.0,
+      "exitmode": "SLTP_ONLY",
+      "exit_mode": "SLTP_ONLY",
+      "EXIT_MODE": "SLTP_ONLY",
+      "ATRPERIOD": 10,
+      "SIGNALDEBOUNCE": 1500,
+      "useAdx": true,
+      "adxLen": 14,
+      "adxSmoothing": 14,
+      "adxThreshold": 20.0,
+      "meta": {
+        "rank": 4.143777195010211,
+        "trades": 35,
+        "profitUsdt": 116.09923614726995,
+        "pnlPct": 5.804961807363497,
+        "maxDdPct": 2.373120874790409,
+        "comboIndex": 1
+      }
+    }
+  }
+}

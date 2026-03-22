@@ -1,0 +1,243 @@
+{
+  "runKey": "2026-02-01_to_now_0bd25bd871",
+  "rangeKey": "2026-02-01_to_now",
+  "pick": "MAX_RANK_PIPELINE",
+  "optProfile": "ENTRY_CORE",
+  "comboGenVersion": 22,
+  "generatedUtc": "2026-03-13T11:55:43.328465+00:00",
+  "stagePreset": [
+    {
+      "name": "coarse_7d",
+      "bars": 672,
+      "keep_ratio": 0.08,
+      "max_keep": 2500,
+      "max_dd_stop_pct": 22.0
+    },
+    {
+      "name": "mid_30d",
+      "bars": 2880,
+      "keep_ratio": 0.25,
+      "max_keep": 500,
+      "max_dd_stop_pct": 27.0
+    },
+    {
+      "name": "full",
+      "bars": null,
+      "keep_ratio": 1.0,
+      "max_keep": null,
+      "max_dd_stop_pct": null
+    }
+  ],
+  "profileConfig": {
+    "SEARCH_MODE": "WIDE",
+    "DELTA_THRESHOLDS": [
+      0.14,
+      0.15,
+      0.16,
+      0.17
+    ],
+    "MIN_SCORES": [
+      72.0,
+      74.0,
+      76.0,
+      78.0
+    ],
+    "ENTRY_SCORE_GAP_FAST_LIST": [
+      2.0,
+      3.0,
+      4.0
+    ],
+    "ENTRY_SCORE_GAP_CONFIRMED_LIST": [
+      8.0,
+      9.0,
+      10.0
+    ],
+    "REENTRY_SCORE_PENALTY_LIST": [
+      4.0,
+      6.0,
+      8.0
+    ],
+    "SL_MULTS": [
+      1.0,
+      1.1,
+      1.2
+    ],
+    "TP_MULTS": [
+      2.8,
+      3.0,
+      3.2
+    ],
+    "CONF_LONG_MINS": [
+      55.0
+    ],
+    "CONF_SHORT_MAXS": [
+      45.0
+    ],
+    "EXIT_MODES": [
+      "SLTP_ONLY"
+    ],
+    "USE_B15_FILTERS": [
+      true
+    ],
+    "B15_LONG_MINS": [
+      52.0,
+      53.0,
+      54.0
+    ],
+    "B15_SHORT_MAXS": [
+      46.0,
+      47.0,
+      48.0
+    ],
+    "USE_DELTA_PERSIST_FILTERS": [
+      true
+    ],
+    "DELTA_PERSIST_THRESHOLDS": [
+      0.09,
+      0.12,
+      0.15
+    ],
+    "USE_DOUBLE_CONFIRM_FILTERS": [
+      true
+    ],
+    "DOUBLE_CONFIRM_BARS_LIST": [
+      1,
+      2
+    ]
+  },
+  "symbols": {
+    "NEARUSDT": {
+      "DELTATHRESHOLD": 0.14,
+      "MINSCORE": 78.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 2.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 4.0,
+      "slmult": 1.0,
+      "tpmult": 3.2,
+      "DELTAPERSISTTHRESHOLD": 0.09,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 2,
+      "meta": {
+        "rank": 13.01555121822253,
+        "trades": 38,
+        "profitUsdt": 288.76265775323145
+      }
+    },
+    "ONDOUSDT": {
+      "DELTATHRESHOLD": 0.14,
+      "MINSCORE": 76.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 3.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 4.0,
+      "slmult": 1.0,
+      "tpmult": 3.2,
+      "DELTAPERSISTTHRESHOLD": 0.12,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 1,
+      "meta": {
+        "rank": 10.10494865108933,
+        "trades": 49,
+        "profitUsdt": 264.81193138892513
+      }
+    },
+    "ZECUSDT": {
+      "DELTATHRESHOLD": 0.14,
+      "MINSCORE": 74.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 3.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 4.0,
+      "slmult": 1.2,
+      "tpmult": 3.2,
+      "DELTAPERSISTTHRESHOLD": 0.12,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 2,
+      "meta": {
+        "rank": 10.067809782485847,
+        "trades": 55,
+        "profitUsdt": 250.4165398525024
+      }
+    },
+    "ETHUSDT": {
+      "DELTATHRESHOLD": 0.17,
+      "MINSCORE": 78.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 4.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 6.0,
+      "slmult": 1.0,
+      "tpmult": 3.2,
+      "DELTAPERSISTTHRESHOLD": 0.09,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 1,
+      "meta": {
+        "rank": 5.274611800062696,
+        "trades": 17,
+        "profitUsdt": 117.42894029031595
+      }
+    },
+    "DOTUSDT": {
+      "DELTATHRESHOLD": 0.14,
+      "MINSCORE": 74.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 2.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 8.0,
+      "slmult": 1.1,
+      "tpmult": 2.8,
+      "DELTAPERSISTTHRESHOLD": 0.12,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 2,
+      "meta": {
+        "rank": 3.8386626781383066,
+        "trades": 42,
+        "profitUsdt": 112.82360883191132
+      }
+    },
+    "SUIUSDT": {
+      "DELTATHRESHOLD": 0.16,
+      "MINSCORE": 74.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 3.0,
+      "ENTRYSCOREGAPCONFIRMED": 9.0,
+      "REENTRYSCOREPENALTY": 8.0,
+      "slmult": 1.0,
+      "tpmult": 3.2,
+      "DELTAPERSISTTHRESHOLD": 0.15,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 1,
+      "meta": {
+        "rank": 3.1670286382404056,
+        "trades": 36,
+        "profitUsdt": 104.3974677903775
+      }
+    },
+    "UNIUSDT": {
+      "DELTATHRESHOLD": 0.15,
+      "MINSCORE": 78.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "ENTRYSCOREGAPFAST": 4.0,
+      "ENTRYSCOREGAPCONFIRMED": 8.0,
+      "REENTRYSCOREPENALTY": 8.0,
+      "slmult": 1.1,
+      "tpmult": 3.0,
+      "DELTAPERSISTTHRESHOLD": 0.12,
+      "DOUBLECONFIRMGO": 1,
+      "DCBARS": 2,
+      "meta": {
+        "rank": -1.5915496576992456,
+        "trades": 19,
+        "profitUsdt": -6.656325996316582
+      }
+    }
+  }
+}

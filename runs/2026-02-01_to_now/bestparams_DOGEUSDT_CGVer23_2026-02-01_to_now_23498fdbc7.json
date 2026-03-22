@@ -1,0 +1,151 @@
+{
+  "RUN_KEY": "2026-02-01_to_now_23498fdbc7",
+  "rangeKey": "2026-02-01_to_now",
+  "pick": "MAX_RANK_PIPELINE",
+  "optProfile": "RISK_BRACKET",
+  "comboGenVersion": 23,
+  "generatedUtc": "2026-03-14T19:04:51.926801+00:00",
+  "stagePreset": [
+    {
+      "name": "coarse_7d",
+      "bars": 672,
+      "keep_ratio": 0.12,
+      "max_keep": 1500,
+      "max_dd_stop_pct": 24.0
+    },
+    {
+      "name": "mid_30d",
+      "bars": 2880,
+      "keep_ratio": 0.35,
+      "max_keep": 300,
+      "max_dd_stop_pct": 28.0
+    },
+    {
+      "name": "full",
+      "bars": null,
+      "keep_ratio": 1.0,
+      "max_keep": null,
+      "max_dd_stop_pct": null
+    }
+  ],
+  "profileConfig": {
+    "SEARCH_MODE": "SEEDED",
+    "DELTA_THRESHOLDS": [
+      0.1
+    ],
+    "MIN_SCORES": [
+      78.0
+    ],
+    "ENTRY_SCORE_GAP_FAST_LIST": [
+      3.0
+    ],
+    "ENTRY_SCORE_GAP_CONFIRMED_LIST": [
+      8.0
+    ],
+    "REENTRY_SCORE_PENALTY_LIST": [
+      8.0
+    ],
+    "SL_MULTS": [
+      0.95,
+      1.05,
+      1.1,
+      1.15,
+      1.25
+    ],
+    "TP_MULTS": [
+      3.0,
+      3.1,
+      3.2,
+      3.3,
+      3.4
+    ],
+    "CONF_LONG_MINS": [
+      55.0
+    ],
+    "CONF_SHORT_MAXS": [
+      45.0
+    ],
+    "EXIT_MODES": [
+      "SLTP_ONLY"
+    ],
+    "USE_B15_FILTERS": [
+      true
+    ],
+    "B15_LONG_MINS": [
+      52.0
+    ],
+    "B15_SHORT_MAXS": [
+      46.0
+    ],
+    "USE_DELTA_PERSIST_FILTERS": [
+      true
+    ],
+    "DELTA_PERSIST_THRESHOLDS": [
+      0.09
+    ],
+    "USE_DOUBLE_CONFIRM_FILTERS": [
+      true
+    ],
+    "DOUBLE_CONFIRM_BARS_LIST": [
+      1.0
+    ]
+  },
+  "symbols": {
+    "DOGEUSDT": {
+      "DELTA_THRESHOLD": 0.1,
+      "DELTATHRESHOLD": 0.1,
+      "MIN_SCORE": 78.0,
+      "MINSCORE": 78.0,
+      "CONFIRM_LONG_MIN": 55.0,
+      "CONFIRMLONGMIN": 55.0,
+      "CONFIRM_SHORT_MAX": 45.0,
+      "CONFIRMSHORTMAX": 45.0,
+      "SL_MULT": 1.1,
+      "sl_mult": 1.1,
+      "SLMULT": 1.1,
+      "slmult": 1.1,
+      "TP_MULT": 3.4,
+      "tp_mult": 3.4,
+      "TPMULT": 3.4,
+      "tpmult": 3.4,
+      "USE_BAYES_MOMENTUM_FILTER": true,
+      "USEBAYESMOMENTUMFILTER": true,
+      "BAYES_MOMENTUM_LONG_MIN": 52.0,
+      "BAYESMOMENTUMLONGMIN": 52.0,
+      "BAYES_MOMENTUM_SHORT_MAX": 46.0,
+      "BAYESMOMENTUMSHORTMAX": 46.0,
+      "USE_DELTA_PERSIST_FILTER": true,
+      "USEDELTAPERSISTFILTER": true,
+      "DELTAPERSISTWINDOWSEC": 600,
+      "DELTA_PERSIST_THRESHOLD": 0.09,
+      "DELTAPERSISTTHRESHOLD": 0.09,
+      "DOUBLE_CONFIRM_GO": true,
+      "DOUBLECONFIRMGO": true,
+      "DC_BARS": 1,
+      "DCBARS": 1,
+      "ENTRY_SCORE_GAP_FAST": 3.0,
+      "ENTRYSCOREGAPFAST": 3.0,
+      "ENTRY_SCORE_GAP_CONFIRMED": 8.0,
+      "ENTRYSCOREGAPCONFIRMED": 8.0,
+      "REENTRY_SCORE_PENALTY": 8.0,
+      "REENTRYSCOREPENALTY": 8.0,
+      "exitmode": "SLTP_ONLY",
+      "exit_mode": "SLTP_ONLY",
+      "EXIT_MODE": "SLTP_ONLY",
+      "ATRPERIOD": 10,
+      "SIGNALDEBOUNCE": 1500,
+      "useAdx": true,
+      "adxLen": 14,
+      "adxSmoothing": 14,
+      "adxThreshold": 20.0,
+      "meta": {
+        "rank": 4.866131585178441,
+        "trades": 12,
+        "profitUsdt": 122.97837549511769,
+        "pnlPct": 6.148918774755884,
+        "maxDdPct": 1.8325531279677767,
+        "comboIndex": 1
+      }
+    }
+  }
+}

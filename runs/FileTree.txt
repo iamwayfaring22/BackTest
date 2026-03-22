@@ -1,0 +1,9 @@
+D:\BotMinScreener\BackTest\runs\;13099484;24.02.2026 22:48:06;25.02.2026 18:53:53
+D:\BotMinScreener\BackTest\runs\results_2025-04-01_4eff7d9ffb.jsonl;661;24.02.2026 22:48:06;24.02.2026 23:07:28
+D:\BotMinScreener\BackTest\runs\results_2025-04-01_5ef165e4de.jsonl;579239;24.02.2026 23:22:24;24.02.2026 23:30:21
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now;12519584;25.02.2026 18:53:53;26.02.2026 21:59:28
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now\results_2026-01-01_to_now_2f42e3dc4a.jsonl;10643358;25.02.2026 23:48:02;25.02.2026 23:54:45
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now\results_2026-01-01_to_now_3f68e87de7.jsonl;492;26.02.2026 20:37:58;26.02.2026 20:37:58
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now\results_2026-01-01_to_now_406022e5e4.jsonl;1874785;25.02.2026 18:53:53;25.02.2026 18:59:47
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now\results_2026-01-01_to_now_6f984e5a8d.jsonl;457;26.02.2026 19:59:40;26.02.2026 19:59:40
+D:\BotMinScreener\BackTest\runs\2026-01-01_to_now\results_2026-01-01_to_now_ec42c1f990.jsonl;492;26.02.2026 21:59:28;26.02.2026 21:59:28

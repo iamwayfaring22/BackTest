@@ -1,0 +1,53 @@
+{
+  "runKey": "2026-01-01_to_2026-01-31_e815576e9a",
+  "rangeKey": "2026-01-01_to_2026-01-31",
+  "pick": "MAX_RANK_ELIGIBLE",
+  "generatedUtc": "2026-03-11T14:09:12.825785+00:00",
+  "symbols": {
+    "NEARUSDT": {
+      "DELTA_THRESHOLD": 0.15,
+      "MIN_SCORE": 76.0,
+      "CONFIRM_LONG_MIN": 55.0,
+      "CONFIRM_SHORT_MAX": 45.0,
+      "USE_BAYES_MOMENTUM_FILTER": true,
+      "BAYES_MOMENTUM_LONG_MIN": 53.0,
+      "BAYES_MOMENTUM_SHORT_MAX": 47.0,
+      "USE_DELTA_PERSIST_FILTER": true,
+      "DELTA_PERSIST_WINDOW_SEC": 600,
+      "DELTA_PERSIST_THRESHOLD": 0.12,
+      "DOUBLE_CONFIRM_GO": true,
+      "DC_BARS": 2,
+      "ENTRY_SCORE_GAP_FAST": 4.0,
+      "ENTRY_SCORE_GAP_CONFIRMED": 10.0,
+      "REENTRY_SCORE_PENALTY": 8.0,
+      "exit_mode": "SLTP_ONLY",
+      "sl_mult": 1.2,
+      "tp_mult": 2.8,
+      "SL_MULT": 1.2,
+      "TP_MULT": 2.8,
+      "ATR_PERIOD": 10,
+      "SIGNAL_DEBOUNCE": 1500,
+      "useAdx": true,
+      "adxLen": 14,
+      "adxSmoothing": 14,
+      "adxThreshold": 20.0,
+      "meta": {
+        "exitMode": "SLTP_ONLY",
+        "slMult": 1.2,
+        "tpMult": 2.8,
+        "useDc": true,
+        "dcBars": 2,
+        "entryScoreGapFast": 4.0,
+        "entryScoreGapConfirmed": 10.0,
+        "reentryScorePenalty": 8.0,
+        "trades": 17,
+        "bothHitBars": 0,
+        "profitUsdt": 3.6916900356623046,
+        "pnlPct": 0.18458450178311525,
+        "maxDdPct": 2.343711723418379,
+        "rank": -1.4560137046097497,
+        "comboIndex": 1
+      }
+    }
+  }
+}

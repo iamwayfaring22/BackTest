@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Данные и кэш
+*.csv
+*.db
+*.sqlite
+*.log
+data/
+cache/
+*.pkl
+*.pickle
+
+# API ключи и секреты
+.env
+config_private.json
+secrets.json
+api_keys.txt
+
+# Результаты бэктестов (опционально)
+# results/
+# backtest_results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
